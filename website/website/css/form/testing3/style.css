@@ -1,0 +1,30 @@
+.input-box {
+  display: flex;
+  align-items: center;
+  width: 320px;
+  border: 1px solid #ccc;
+  height: 45px;
+  border-radius: 4px;
+  /* overflow: hidden; */
+}
+
+.icon-box {
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+.divider {
+  width: 1px;
+  height: 80%;
+  background-color: #ccc; /* បន្ទាត់ពូខាន់ */
+}
+
+.input-box input {
+  flex: 1;
+  border: 1 solid balck;
+  padding: 10px;
+  outline: none;
+  font-size: 15px;
+}

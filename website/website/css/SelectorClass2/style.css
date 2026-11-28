@@ -1,0 +1,22 @@
+.gallery{
+
+    background-color: white;
+    width: 250px;
+    height: 350px;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+img{
+    width: 250px;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+.gallery:hover{
+    color: blue;
+    transform: translateY(10%);
+    transition:1s ;
+}

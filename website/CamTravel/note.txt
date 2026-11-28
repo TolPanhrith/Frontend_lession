@@ -1,0 +1,25 @@
+One important concept to remember:
+Term	Meaning
+Component	A reusable piece of UI
+Import	Bring a component from another file
+Export	Make a component available to other files
+Props	Send data from one component to another
+.map()	Repeat something for each item in an array
+
+
+===========================================
+5. ចំណុចសំខាន់ដែលត្រូវចាំ
+File / Syntax	តួនាទី
+destinations.js	រក្សាទុកទិន្នន័យ
+PopularPlaces.jsx	ជ្រើសរើស និង Loop ទិន្នន័យ
+DestinationCard.jsx	បង្ហាញ Card មួយ
+import	នាំយកទិន្នន័យ ឬ Component ពី File ផ្សេង
+export	អនុញ្ញាតឱ្យ File ផ្សេងយកទៅប្រើ
+props	បញ្ជូនទិន្នន័យពី Parent ទៅ Child
+.map()	Loop លើ Array ដើម្បីបង្កើត Element ច្រើន
+
+
+ចំណុចដែលសំខាន់បំផុត៖
+- PopularPlaces = Parent Component (Component មេ)
+- DestinationCard = Child Component (Component កូន)
+- destination={place} = បញ្ជូនទិន្នន័យពីមេទៅកូន។

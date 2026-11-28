@@ -1,0 +1,97 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--teal);
+  color: white;
+  box-shadow: 0 4px 18px #003c351c;
+}
+
+.container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  white-space: nowrap;
+  font-size: 2rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -1.8px;
+}
+
+.brand strong {
+  color: #ffbd26;
+}
+
+.nav-links, .nav-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2.2vw, 30px);
+}
+
+.nav-links a, .language-button {
+  color: white;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #fff1b8;
+}
+
+.chevron {
+  margin-left: 4px;
+}
+
+.nav-actions button {
+  border: 0;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.language-button {
+  white-space: nowrap;
+}
+
+.profile-button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ffffffa8 !important;
+  border-radius: 50%;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 760px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 12px 0;
+    gap: 12px 22px;
+  }
+
+  .brand {
+    font-size: 1.7rem;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links a, .language-button {
+    font-size: .9rem;
+  }
+}

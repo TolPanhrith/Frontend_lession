@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Max",
+    "price": 120,
+    "image": "https://picsum.photos/seed/shoe1/300/300",
+    "title": "Comfortable running shoes"
+  },
+  {
+    "id": 2,
+    "name": "Adidas UltraBoost",
+    "price": 150,
+    "image": "https://picsum.photos/seed/shoe2/300/300",
+    "title": "High performance running shoes"
+  },
+  {
+    "id": 3,
+    "name": "Puma Runner",
+    "price": 90,
+    "image": "https://picsum.photos/seed/shoe3/300/300",
+    "title": "Lightweight sports shoes"
+  },
+  {
+    "id": 4,
+    "name": "Reebok Classic",
+    "price": 80,
+    "image": "https://picsum.photos/seed/shoe4/300/300",
+    "title": "Classic sneakers"
+  },
+  {
+    "id": 5,
+    "name": "New Balance 574",
+    "price": 95,
+    "image": "https://picsum.photos/seed/shoe5/300/300",
+    "title": "Retro comfort shoes"
+  },
+  {
+    "id": 6,
+    "name": "Converse Chuck Taylor",
+    "price": 70,
+    "image": "https://picsum.photos/seed/shoe6/300/300",
+    "title": "Iconic casual sneakers"
+  },
+  {
+    "id": 7,
+    "name": "Vans Old Skool",
+    "price": 85,
+    "image": "https://picsum.photos/seed/shoe7/300/300",
+    "title": "Skate shoes"
+  },
+  {
+    "id": 8,
+    "name": "Asics Gel-Kayano",
+    "price": 160,
+    "image": "https://picsum.photos/seed/shoe8/300/300",
+    "title": "Premium running support shoes"
+  },
+  {
+    "id": 9,
+    "name": "Under Armour Charged",
+    "price": 110,
+    "image": "https://picsum.photos/seed/shoe9/300/300",
+    "title": "Training shoes"
+  },
+  {
+    "id": 10,
+    "name": "Fila Disruptor",
+    "price": 75,
+    "image": "https://picsum.photos/seed/shoe10/300/300",
+    "title": "Chunky sneakers"
+  },
+  {
+    "id": 11,
+    "name": "Nike Revolution",
+    "price": 100,
+    "image": "https://picsum.photos/seed/shoe11/300/300",
+    "title": "Daily running shoes"
+  },
+  {
+    "id": 12,
+    "name": "Adidas NMD",
+    "price": 140,
+    "image": "https://picsum.photos/seed/shoe12/300/300",
+    "title": "Street style shoes"
+  },
+  {
+    "id": 13,
+    "name": "Puma RS-X",
+    "price": 130,
+    "image": "https://picsum.photos/seed/shoe13/300/300",
+    "title": "Bold sneakers"
+  },
+  {
+    "id": 14,
+    "name": "Reebok Nano",
+    "price": 125,
+    "image": "https://picsum.photos/seed/shoe14/300/300",
+    "title": "Training shoes"
+  },
+  {
+    "id": 15,
+    "name": "New Balance 990",
+    "price": 175,
+    "image": "https://picsum.photos/seed/shoe15/300/300",
+    "title": "Premium comfort shoes"
+  },
+  {
+    "id": 16,
+    "name": "Converse Run Star",
+    "price": 95,
+    "image": "https://picsum.photos/seed/shoe16/300/300",
+    "title": "Platform sneakers"
+  },
+  {
+    "id": 17,
+    "name": "Vans Slip-On",
+    "price": 65,
+    "image": "https://picsum.photos/seed/shoe17/300/300",
+    "title": "Easy wear shoes"
+  },
+  {
+    "id": 18,
+    "name": "Asics Nimbus",
+    "price": 170,
+    "image": "https://picsum.photos/seed/shoe18/300/300",
+    "title": "Soft cushioned shoes"
+  },
+  {
+    "id": 19,
+    "name": "Under Armour HOVR",
+    "price": 135,
+    "image": "https://picsum.photos/seed/shoe19/300/300",
+    "title": "Energy return shoes"
+  },
+  {
+    "id": 20,
+    "name": "Fila Ray",
+    "price": 85,
+    "image": "https://picsum.photos/seed/shoe20/300/300",
+    "title": "Street style sneakers"
+  }
+]

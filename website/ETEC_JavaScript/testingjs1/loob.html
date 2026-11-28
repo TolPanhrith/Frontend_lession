@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //for loop ,while loop,for each, for in,for of
+      //s3 = start ,stop , step
+      //let, var, const
+      //
+      //for loop
+      for (let i = 0; i < 5; i++) {
+        // console.log("hi");//4
+        document.write(i + 1 + ".love you<br>");
+      }
+      //while loop
+      let j = 0;
+      while (j < 5) {
+        document.write("Hello<br>");
+        j++;
+      }
+      //do while
+      let k = 0;
+      do {
+        document.write("hi<br>");
+        k++;
+      } while (k < 5);
+      //for each
+      let numbers = [10, 20 ,30, 40];
+      for (let i=0;i<number.length;i++){
+        document.write("index["+i+"]" + numbers[i] + "<br>");
+      }
+      document.write("use with for each <br>");
+      numbers.forEach(value =>{
+        document.write(value + "<br>");
+      })
+      document.write("use with for each wite index <br>");
+      numbers.forEach(value,index =>{
+        document.write(index +":"+value+ "<br>");
+      })
+      
+    </script>
+  </body>
+</html>

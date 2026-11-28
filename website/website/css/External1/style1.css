@@ -1,0 +1,26 @@
+h1 {
+    color: red;
+    background-color: white;
+    width: 900px;
+    text-align: center;
+    font-family: "Tagesschrift", system-ui;
+}
+
+/* FLEX CONTAINER */
+.content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* IMAGE */
+.content img {
+    width: 400px;
+    height: auto;
+}
+
+/* TEXT */
+.content p {
+    font-size: 24px;
+    text-align: left;
+}

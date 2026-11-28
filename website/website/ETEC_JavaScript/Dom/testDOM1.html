@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1 id="text">Hello</h1>
+    <h2 id="hi">Hi JS</h2>
+    <img id="image" width="250px" height="400px" src="https://i.pinimg.com/736x/20/c0/76/20c07602d390e974a8c3b3666f6a5359.jpg" alt="">
+    <button onclick="change()">Change</button>
+    <script>
+        function change(){
+            document.getElementById("text").innerText="DOMA=KDMV"
+            document.getElementById("hi").style.color="red"
+            document.getElementById("image").src="https://i.pinimg.com/736x/dd/0d/e6/dd0de6e9a5ec3abc2905b3457618bde9.jpg"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+.destination-card {
+  overflow: hidden;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 28px #07564a18;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.destination-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 35px #07564a28;
+}
+
+.card-image-wrap {
+  height: 225px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s;
+}
+
+.destination-card:hover img {
+  transform: scale(1.06);
+}
+
+.popular-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 7px 15px;
+  border-radius: 25px;
+  background: #ffffffed;
+  color: #31464d;
+  font-size: .85rem;
+  font-weight: 800;
+}
+
+.card-body {
+  padding: 20px 22px 23px;
+}
+
+.card-location {
+  margin: 0;
+  color: #079c8e;
+  font-size: .85rem;
+  font-weight: 800;
+}
+
+.card-body h3 {
+  margin: 7px 0;
+  color: #183d40;
+  font-size: 1.4rem;
+}
+
+.card-body > p:not(.card-location) {
+  min-height: 52px;
+  color: #718187;
+  line-height: 1.6;
+}
+
+.card-link {
+  display: inline-flex;
+  gap: 10px;
+  color: white;
+  font-weight: 900;
+  border: 2px black;
+  background-color: #008f83;
+}
+/* Buttons container */
+.card-buttons {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Explore More button */
+.explore-button {
+  background-color: #0d9488;
+  color: white;
+  padding: 12px 8px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: background-color 200ms ease;
+  cursor: pointer;
+  flex: 1;
+}
+
+.explore-button:hover {
+  background-color: #0f766e;
+}
+
+/* Review button */
+.review-button {
+  background-color: white;
+  border: 1px solid #0f766e;
+  color: #0f766e;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: background-color 200ms ease;
+  cursor: pointer;
+  flex: 1;
+}
+
+.review-button:hover {
+  background-color: #f1f5f9;
+}

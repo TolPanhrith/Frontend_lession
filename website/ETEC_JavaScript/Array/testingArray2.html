@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="back()">back</button>
+    <img id="image" width="250px" height="400px" src="https://i.pinimg.com/736x/c3/44/80/c344803ab7b029a058c7ba85fc79eb4e.jpg" alt="slow">
+    <button onclick="next()">next</button>
+    <script>
+        let image=[
+            "https://i.pinimg.com/736x/11/34/ed/1134eda77a6be7e2becc87d0f27868ce.jpg",
+            "https://i.pinimg.com/1200x/d8/1c/73/d81c7364b1afc15ed886862743296625.jpg",
+            "https://i.pinimg.com/1200x/ed/6d/20/ed6d208fb40b63bae60d2927d799c191.jpg"
+        ];
+        let index=0;
+        function next(){
+            index++;
+            document.getElementById("image").src=image[index];
+        }
+        function back(){
+            index--;
+            document.getElementById("image").src=image[index];
+        }
+    </script>
+</body>
+</html>

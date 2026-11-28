@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h5 id="result"></h5>
+    <button onclick="product()">product</button>
+    <h3 id="result1"></h3>
+    <button onclick="device()">result1</button>
+    <Script>
+        // non return function not parameter
+        function product(){
+            let a=parseInt(prompt("Enter a="));
+            let b=parseInt(prompt("Enter b="));
+            document.getElementById("result").innerHTML=(a+"*"+b+"="+(a*b));
+        }
+        // non return function has parameter
+        function device(x,y){
+            x=parseFloat(prompt("Enter x="));
+            y=parseFloat(prompt("Enter y="));
+            document.getElementById("result1").innerHTML=(x+"/"+y+"="+(x/y));
+
+        } 
+    </Script>
+</body>
+</html>

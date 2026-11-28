@@ -1,0 +1,10 @@
+**/node_modules/
+**/vendor/
+**/dist/
+**/build/
+**/.env
+**/.env.*
+!**/.env.example
+**/.git/
+.DS_Store
+Thumbs.db

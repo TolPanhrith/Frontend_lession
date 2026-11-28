@@ -1,0 +1,83 @@
+Part 1 – Basic setup
+1. 1. src/index.css
+   Write first
+   Global CSS: font, colors, body, margins, and basic styles.
+2. 2. src/main.jsx
+   
+   Start React and connect the application.
+3. 3. src/App.jsx
+   
+   Prepare the main application structure and page routing.
+4. 4. src/App.css
+   
+   Shared styles for the application.
+
+Part 2 – Website layout
+Build the elements shared across pages.
+1. 5. components/layout/Navbar.jsx
+   
+   Logo, Home, Destination, About Us, Contact, Language and Profile.
+2. 6. components/layout/Navbar.css
+   
+   Style the navigation bar to match your screenshot.
+3. 7. components/layout/Footer.jsx
+   
+   Create the bottom section of your website.
+4. 8. components/layout/Footer.css
+   
+   Style the footer.
+5. 9. components/layout/ScrollToTop.jsx
+   
+   Automatically scroll to the top when changing pages.
+
+Part 3 – Home page
+Build the main website sections from top to bottom.
+1. 10. components/home/HeroSection.jsx
+   
+   Large background image, title, description and slider.
+2. 11. components/home/HeroSection.css
+   
+   Hero image size, text positioning, overlay and buttons.
+3. 12. data/destinations.js
+   
+   Store destination names, locations, descriptions and image paths.
+4. 13. components/home/DestinationCard.jsx
+   
+   Build one reusable destination card.
+5. 14. components/home/DestinationCard.css
+   
+   Style the card and image.
+6. 15. components/home/PopularPlaces.jsx
+   
+   Display multiple destination cards using .map().
+7. 16. components/home/PopularPlaces.css
+   
+   Create the mint-green section and card grid.
+8. 17. components/home/WhyChooseUs.jsx
+   
+   Create the benefits section.
+9. 18. components/home/WhyChooseUs.css
+   
+   Style the benefits section.
+10. 19. pages/Home.jsx
+    
+    Import and combine HeroSection, PopularPlaces and WhyChooseUs.
+
+Part 4 – Other pages
+1. 20. pages/About.jsx
+   
+   About CamTravel page.
+2. 21. pages/Contact.jsx
+   
+   Contact form.
+3. 22. pages/Destinations.jsx
+   
+   Display all destination cards.
+
+Part 5 – Final integration
+1. 23. Return to App.jsx
+   
+   Connect Navbar, Footer, ScrollToTop and all pages.
+2. 24. Test your website
+   
+   Check all navigation links, images, slider buttons and responsive design.

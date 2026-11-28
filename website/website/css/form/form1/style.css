@@ -1,0 +1,19 @@
+body{
+    background-color: dodgerblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 800px;
+    height: 500px;
+    display:;
+}
+input[type=text],[type=email],[type=password]{
+    background-color: blue;
+    width: 100px;
+}

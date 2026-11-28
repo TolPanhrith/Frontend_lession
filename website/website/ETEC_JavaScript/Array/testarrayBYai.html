@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student List</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="text-primary mb-4">Student List</h2>
+        <table class="table table-striped text-center align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Major</th>
+                    <th>GPA</th>
+                    <th>Year</th>
+                    <th>Image</th>
+                </tr>
+            </thead>
+            <tbody id="datas">
+                </tbody>
+        </table>
+        <button onclick="Show()" class="btn btn-primary">Show Data</button>
+    </div>
+
+    <script>
+        // Fixed the array: Added quotes to GPA/Year so the Image URL is consistently at index [6]
+        let datas = [
+            [101, "Dara", "Male", "IT", "3.2", "3", "https://img.freepik.com/premium-vector/vector-illustration-cartoon-cute-boy-standing-smiling-casual-clothes_181870-765.jpg"],
+            [102, "Bopha", "Female", "ITE", "4.0", "4", "https://cdn.pixabay.com/photo/2022/04/06/11/30/girl-7115394_960_720.jpg"],
+            [103, "Bopha", "Female", "ITE", "4.0", "4", "https://cdn.pixabay.com/photo/2022/04/06/11/30/girl-7115394_960_720.jpg"],
+            [104, "Bopha", "Female", "ITE", "4.0", "4", "https://cdn.pixabay.com/photo/2022/04/06/11/30/girl-7115394_960_720.jpg"],
+            [105, "Bopha", "Female", "ITE", "4.0", "4", "https://cdn.pixabay.com/photo/2022/04/06/11/30/girl-7115394_960_720.jpg"],
+            [106, "Bopha", "Female", "ITE", "4.0", "4", "https://cdn.pixabay.com/photo/2022/04/06/11/30/girl-7115394_960_720.jpg"]
+        ];
+
+        function Show() {
+            const tableBody = document.getElementById('datas');
+            let content = ""; // Using a string buffer is much faster than updating innerHTML inside the loop
+
+            for (let i = 0; i < datas.length; i++) {
+                content += `
+                    <tr>
+                        <td>${datas[i][0]}</td>
+                        <td>${datas[i][1]}</td>
+                        <td>${datas[i][2]}</td>
+                        <td>${datas[i][3]}</td>
+                        <td>${datas[i][4]}</td>
+                        <td>${datas[i][5]}</td>
+                        <td>
+                            <img src="${datas[i][6]}" width="50px" height="50px" class="rounded shadow-sm" alt="Student Image">
+                        </td>
+                    </tr>
+                `;
+            }
+            
+            tableBody.innerHTML = content;
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

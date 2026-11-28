@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <table>
+        <tr>
+        <th>id</th>
+        <th>name</th>
+        <th>gender</th>
+        <th>age</th>
+        <th>salary</th>
+      </tr>
+    </table>
+    <script>
+      let id = parseInt(prompt("enter ID="));
+      let name = prompt("enter name=");
+      let gender = parseInt(prompt("enter gender="));
+      let age = parseInt(prompt("enter age="));
+      let salary = parseInt(prompt("enter salary="));
+      document.write(`
+      <table>
+      <tr>
+        <th>id</th>
+        <th>name</th>
+        <th>gender</th>
+        <th>age</th>
+        <th>salary</th>
+      </tr>
+      <tr>
+        <td>${id}</td>
+        <td>${name}</td>
+        <td>${gender}</td>
+        <td>${age}</td>
+        <td>${salary}</td>
+      </tr>
+    </table>
+        `);
+    </script>
+  </body>
+</html>

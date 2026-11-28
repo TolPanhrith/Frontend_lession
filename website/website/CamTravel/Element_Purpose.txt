@@ -1,0 +1,7 @@
+Element	Purpose
+<div>	    Groups elements without giving them a specific meaning.
+<section>	Groups related content into a meaningful section.
+<header>	Represents the header of a page or section.
+<footer>	Represents the footer of a page or section.
+<article>	Represents independent content, such as a blog post.
+<nav>	    Represents navigation links.

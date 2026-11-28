@@ -1,0 +1,30 @@
+body{
+    background-color: black;
+    display: flex;
+}
+ul{
+    background-color: brown;
+    height: 100vh;
+    width: 30%;
+    /* display: inline-block;
+    justify-content: space-between; */
+    line-height: 50px; 
+    list-style: none;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    /* display: flex; */
+}
+li a{
+    text-decoration: none;
+    color: white;
+}
+.container{
+    background-color: dodgerblue;
+    color: aliceblue;
+    width: 70%;
+    height: 100vh;
+}
+h1{
+    margin-left: 20px;
+}

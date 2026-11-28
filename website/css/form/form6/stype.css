@@ -1,0 +1,74 @@
+body{
+    background:linear-gradient(rgba(149, 36, 36, 0.684),rgba(55, 0, 255, 0.928));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 200px;
+    height: 100vh;
+}
+.login-form{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px white;
+    height: 300px;
+    width: 200px;
+}
+.login-form h2{
+    text-align: center;
+}
+.sub{
+    text-align: center;
+    margin: 10px;
+    margin-top: 0px;
+}
+.sub1{
+    border: none;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+    height:20px;
+}
+.sub2{
+    border: none;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+    height:20px;
+}
+.input-box {
+    margin: 10px;
+}
+input[type=email],input[type=password]{
+    border-radius: 5px;
+    box-shadow: 1 px 1px 10px;
+}
+a{
+    color: blue;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 10px;
+}
+a:hover{
+    color: red;
+    background-color:white;
+    font-weight: bold;
+}
+.login{
+    text-align: center;
+    margin: 10px;
+}
+.btn-login-btn{
+    background-color: blue;
+    border-radius: 10px;
+    height: 20px;
+    width: 100px;
+    border: none;
+}
+#btn2{
+    font-size: 15px;
+}
+p{
+    font-size: 15px;
+}

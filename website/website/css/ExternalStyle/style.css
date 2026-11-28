@@ -1,0 +1,12 @@
+body{
+    background-color: dodgerblue;
+}
+h1{
+    background-color: rgba(0, 0, 0, 0.187);
+    width:px;
+    color: rgb(255, 255, 255);
+    font-family:"Tagesschrift", system-ui ;
+}
+img{
+    border-radius: 20px;
+}

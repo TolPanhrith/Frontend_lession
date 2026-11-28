@@ -1,0 +1,9 @@
+| Vue.js       | React.js                              |
+|---           |---                                    |
+| `<template>` | `return (...)`                        |
+| `<script>`   | JavaScript inside `.jsx`              |
+| `<style>`    | Separate `.css` file or CSS-in-JS     |
+| `.vue`       | `.jsx` or `.tsx`                      |
+| `v-if`       | Conditional rendering (`&&`, ternary) |
+| `v-for`      | `.map()`                              |
+| `v-model`    | `useState` + `onChange`               |

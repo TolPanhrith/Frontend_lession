@@ -1,0 +1,38 @@
+How data travels
+================
+
++--------------------------------------------------------------+
+|                         destinations.js                      |
+|                                                              |
+|                 Contains 6 destination objects              |
++--------------------------------------------------------------+
+                              |
+                              |
+                              v
+                    [ import destinations ]
+                              |
+                              v
++--------------------------------------------------------------+
+|                       PopularPlaces.jsx                      |
+|                                                              |
+|          Loops through the 6 objects using .map()            |
++--------------------------------------------------------------+
+                              |
+                              |
+                              v
+                       [ destination= ]
+                              |
+                              v
++--------------------------------------------------------------+
+|                      DestinationCard.jsx                     |
+|                                                              |
+|          Receives one destination through props             |
++--------------------------------------------------------------+
+
+
+What happens:
+- destinations.js stores all 6 destination objects.
+- PopularPlaces.jsx imports them and uses .map() to loop through them.
+- On each loop, destination represents one object.
+- destination={destination} sends that object to DestinationCard.jsx.
+- DestinationCard.jsx receives the object through props and displays it.

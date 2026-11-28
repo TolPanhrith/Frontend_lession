@@ -1,0 +1,51 @@
+CamTravel/
+│
+├── public/
+│   └── images/
+│
+├── src/
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── logo.png
+│   │   │   ├── angkor-wat.jpg
+│   │   │   ├── koh-rong.jpg
+│   │   │   └── kampot.jpg
+│   │   │
+│   │   └── icons/
+│   │
+│   ├── components/
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   └── ScrollToTop.jsx
+│   │   │
+│   │   └── home/
+│   │       ├── HeroSection.jsx
+│   │       ├── PopularPlaces.jsx
+│   │       ├── DestinationCard.jsx
+│   │       └── WhyChooseUs.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx
+│   │   └── Destinations.jsx
+│   │
+│   ├── data/
+│   │   └── destinations.js
+│   │
+│   ├── styles/
+│   │   ├── Navbar.css
+│   │   ├── HeroSection.css
+│   │   ├── PopularPlaces.css
+│   │   └── Footer.css
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── package.json
+└── vite.config.js

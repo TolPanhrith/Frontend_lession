@@ -1,0 +1,60 @@
+/* body {
+  background-color: black;
+} */
+.header {
+  background-color: white;
+  height: 300px;
+  width: 100%;
+}
+.klassy {
+  display: flex;
+  justify-content: center;
+}
+.navbar {
+  align-items: center;
+  justify-content: space-around;
+  font-size: 20px;
+}
+.nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  list-style: none;
+  color: black;
+}
+a {
+  color: black;
+  text-decoration: none;
+  font-family: Calibri;
+}
+a:hover{
+  font-weight: bold;
+}
+.nav {
+  /* background-color: red; */
+  height: 750px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 30px;
+}
+.product1 {
+  background-color: rgba(128, 128, 128, 0.374);
+  width: 300px;
+  height: 100%;
+}
+
+p{
+  font-size: 20px;
+  font-family:Calibri ;
+  margin-left: 20px;
+}
+h2{
+  font-size: 30px;
+  margin-left: 20px;
+}
+.watchs {
+  width: 300px;
+  height: 600px;
+}

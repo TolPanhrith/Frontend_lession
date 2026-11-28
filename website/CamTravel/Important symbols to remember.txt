@@ -1,0 +1,13 @@
+Code	Meaning
+//	JavaScript comment
+{}	Object, code block, or JavaScript expression (depends on context)
+[]	Array
+()	Function parameters or function call
+=>	Arrow function
+===	Strict equality comparison
+? :	Ternary condition
+.	Access an object's property
+map()	Loop through array items
+onClick	Run code when clicked
+useState()	Manage changing data
+return()	Return JSX to display

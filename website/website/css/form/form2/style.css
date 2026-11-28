@@ -1,0 +1,49 @@
+body{
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://images.pexels.com/photos/956999/milky-way-starry-sky-night-sky-star-956999.jpeg?cs=srgb&dl=pexels-felix-mittermeier-956999.jpg&fm=jpg);
+    background-size: cover;
+
+}
+*{
+    font-family: Calibri ;
+}
+.login-form{
+    background-color: rgba(240, 248, 255, 0.381);
+    width: 500px;
+    height: 500px;
+    font-size: 40px;
+    border-radius: 20px;
+    border: 1px solid white;
+    margin: 100px;
+    box-shadow: 1px 1px 10px black;
+}
+.login-form h2{
+    text-align: center;
+}
+.input-box{
+    padding: 10px;
+}
+input[type=text],[type=Password]{
+    font-size: 20px;
+    width: 250px;
+    height: 40px;
+    border-radius: 10px;
+}
+.btn-login{
+    background-color: white;
+    width: 200px;
+    height: 60px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: auto;
+    display: block;
+    font-size: 40px;
+}
+.btn-login:hover{
+    background-color: gray;
+    font-weight: bold;
+
+}

@@ -1,0 +1,63 @@
+body{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-get{
+    background-color: rgba(255, 255, 255, 0.735);
+    width: 800px;
+    height: 1000px;
+    font-size: 40px;
+    border: 1px solid black;
+    border-radius: 10px ;
+    margin-top: 100px;
+    box-shadow: 2px 2px 20px red;
+}
+.form-get h2{
+    text-align: center;
+}
+.form-get hr{
+    width: 90%;
+    margin-bottom: 10px;
+    margin-top: -40px;
+}
+.input-box{
+    font-size: 40px;
+    margin-left:20px ;
+    margin: 40px;
+}
+input[type=text],input[type=email]{
+    width: 90%;
+    height: 60px;
+    font-size:25px ;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px gray;
+    padding-left: 50px;
+
+}
+.submit{
+    width: 250px;
+    height: 70px;
+    font-size: 40px;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    margin-top: 70px;
+}
+.submit:hover{
+    background-color: rgba(0, 0, 255, 0.416);
+    font-weight: bold;
+}
+.input-box{
+    position: relative;
+}
+.input-box i{
+    position: absolute;
+    top: 50%;
+    left:0%;
+}
+.input-box input::placeholder{
+    padding-left: 0px;
+
+} 

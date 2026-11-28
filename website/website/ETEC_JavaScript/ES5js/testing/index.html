@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body>
+    <h1>list</h1>
+    <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#hey">
+  list student
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="hey" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Personal Information student</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="p-3">
+            <input type="text" placeholder="Enter ID" class="form-control" name="" id="id">
+        </div>
+        <div class="p-3">
+            <input type="text" placeholder="Enter Name" class="form-control" name="" id="name">
+        </div>
+        <div class="p-3">
+            <input type="text" placeholder="Enter gender" class="form-control" name="" id="gender">
+        </div>
+        <div class="p-3">
+            <input type="text" placeholder="Enter Age" class="form-control" name="" id="age">
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" onclick="Add()" class="btn btn-primary">Add</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container m-5">
+    <table class="table table-bordered table-hover">
+        <thead class="text-center">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Gender</th>
+                <th>Age</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <!-- <tbody class=" text-center">
+            <tr>
+                <td></td>
+                <td >
+                    <button class="btn btn-primary">Update</button>
+                    <button class="btn btn-danger">delete</button>
+                </td>
+            </tr>
+        </tbody> -->
+        <tbody id="datas" class="text-center">
+
+        </tbody>
+    </table>
+</div>
+<script>
+    let product=[];
+let Updateindex=-1;
+function Add(){
+    let id=parseInt(document.getElementById("id").value);
+    let name = document.getElementById("name").value;
+    let gender=document.getElementById("gender").value;
+    let age = parseInt(document.getElementById("age").value);
+
+    if(Updateindex===-1){
+
+     // create object array
+    let pro={
+        id:id,
+        name:name,
+        gender:gender,
+        age:age,
+    }  
+    product.push(pro); 
+    }
+    else{
+        product[Updateindex].id=id;
+        product[Updateindex].name=name;
+        product[Updateindex].gender=gender;
+        product[Updateindex].age=age;
+        Updateindex=-1;
+    }
+
+    
+    // calling fuction
+    show();
+
+
+}
+
+function show(){
+    let row="";
+    for(let i=0;i<product.length;i++){
+        row += `
+        <tr>
+                <td>${product[i].id}</td>
+                <td>${product[i].name}</td>
+                <td>${product[i].gender}</td>
+                <td>${product[i].age}</td>
+                <td >
+                    <button class="btn btn-primary" onclick="Update(${i})">Update</button>
+                    <button class="btn btn-danger" onclick="Delete(${i})">delete</button>
+                </td>
+            </tr>
+        `;
+    }
+    document.getElementById("datas").innerHTML = row;
+}
+
+function Delete(index){
+    product.splice(index,1);
+    show();
+}
+function Update(index){
+    document.getElementById("id").value=product[index].id;
+    document.getElementById("name").value = product[index].name;
+    document.getElementById("gender").value = product[index].gender;
+    document.getElementById("age").value = product[index].age;
+    Updateindex=index;
+    let modal = new bootstrap.Modal(document.getElementById("hey"));
+    modal.show();
+}
+</script>
+</body>
+</html>
